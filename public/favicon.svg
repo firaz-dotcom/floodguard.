@@ -1,0 +1,20 @@
+```svg
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" rx="12" fill="url(#fg_bg)" />
+  <circle cx="24" cy="24" r="21" stroke="#2496E8" stroke-width="1.5" stroke-opacity="0.4" />
+  <path d="M11 22.5L24 12L37 22.5V31.5H11V22.5Z" fill="#FFFFFF" fill-opacity="0.95" />
+  <path d="M9 23L24 10.8L39 23" stroke="#EAF5FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="21.5" y="21" width="5" height="6.5" rx="1" fill="#142B45" />
+  <path d="M6 32.5C10.5 30 15 35 19.5 32.5C24 30 28.5 35 33 32.5C37.5 30 40.5 33.5 42 32.5V39C42 40.6569 40.6569 42 39 42H9C7.34315 42 6 40.6569 6 39V32.5Z" fill="#2496E8" />
+  <path d="M6 36.5C10.5 34.5 15 38.5 19.5 36.5C24 34.5 28.5 38.5 33 36.5C37.5 34.5 40.5 37.5 42 36.5" stroke="#EAF5FF" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M36.5 9L43.5 21H29.5L36.5 9Z" fill="#E53935" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M36.5 13.5V16.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="36.5" cy="19" r="0.9" fill="#FFFFFF" />
+  <defs>
+    <linearGradient id="fg_bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142B45" />
+      <stop offset="1" stop-color="#1677D2" />
+    </linearGradient>
+  </defs>
+</svg>
+```
